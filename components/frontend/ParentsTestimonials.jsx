@@ -31,6 +31,13 @@ const testimonials = [
     media: 
       "https://firebasestorage.googleapis.com/v0/b/boardingadmissions-f3ba3.appspot.com/o/boardingadmission%2FBoarding%20Addmision.mp4?alt=media&token=58a8f841-629d-4c96-abc6-5587304121c3",
   },
+  {
+    name: "Isha Arora",
+    quote: "Proud Mother of Barkat Arora who secured admission to Welham Girls' School.",
+    type: "video",
+    media: 
+      "stories/isha-arora.mp4",
+  },
 ];
 
 export default function TestimonialSwiper() {

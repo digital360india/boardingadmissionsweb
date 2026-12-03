@@ -109,6 +109,33 @@ const team = [
     school: "Ecole Globale",
     videoSrc: "",
   },
+  {
+    story:
+      "",
+    imageSrc: "/icons/logo.enc",
+    name: "Mahira Sehgal",
+    school: "Welham Girls' School",
+    videoSrc: "",
+    teamimage: "/stories/Mahira-Sehgal.jpeg",
+  },
+  {
+    story:
+      "",
+    imageSrc: "/icons/logo.enc",
+    name: "Tanishi Kamini",
+    school: "Mayo Girls' College, Ajmer",
+    videoSrc: "",
+    teamimage: "/stories/Aditi-Kamini.jpeg",
+  },
+  {
+    story:
+      "",
+    imageSrc: "/icons/logo.enc",
+    name: "Kavyaa Mittal",
+    school: "Scindia Kanya Vidyalaya, Gwalior",
+    videoSrc: "",
+    teamimage: "/stories/Ankur-Mittal.jpeg",
+  },
 ];
 
 
