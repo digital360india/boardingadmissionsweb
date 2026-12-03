@@ -6,7 +6,7 @@ First, run the de.  velopment server:
           
 ```bash   
 npm run dev
-# or
+# or 
 yarn dev         
 # or
      pnpm devasd sd
