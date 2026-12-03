@@ -10,7 +10,7 @@ npm run dev
 yarn dev         
 # or
      pnpm devasd sd
-#   
+#    
 bun dev
 ```             b.                            
 ds
