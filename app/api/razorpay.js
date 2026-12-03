@@ -1,10 +1,13 @@
+// app/api/razorpay.js
 import Razorpay from "razorpay";
-const key_id = process.env.NEXT_PUBLIC_RAZORPAY_KEY_ID;
-const key_secret = process.env.RAZORPAY_KEY_SECRET;
 
-const RazorpayInstance = new Razorpay({
-  key_id,
-  key_secret,
-});
+export function getRazorpay() {
+  const key_id = process.env.RAZORPAY_KEY_ID;
+  const key_secret = process.env.RAZORPAY_KEY_SECRET;
 
-export default RazorpayInstance;
+  if (!key_id || !key_secret) {
+    throw new Error("Razorpay keys are not configured");
+  }
+
+  return new Razorpay({ key_id, key_secret });
+}
